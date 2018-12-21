@@ -7,7 +7,7 @@ Most subway stations in NYC have digital train arrival clocks which display the 
 
 Since I live near a subway station, I wanted one of these for my very own in my livingroom. So I made one. Mine looks like this:
 
-![](MySubwayClock.jpg)
+![](https://user-images.githubusercontent.com/46051923/50366056-85f7c280-0545-11e9-94c6-7a7a286da429.jpg)
 
 The upper section shows the arrival times in minutes for uptown trains at my station and the lower section shows the same for the trains running downtown.
 
