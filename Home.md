@@ -2,7 +2,7 @@
 ## What is it?
 Most subway stations in NYC have digital train arrival clocks which display the times of the next train arrivals and look like this:
 
-![](MTAClock.jpg)
+![](https://user-images.githubusercontent.com/46051923/50366027-52b53380-0545-11e9-87f1-546a73cafe5d.jpg)
 
 
 Since I live near a subway station, I wanted one of these for my very own in my livingroom. So I made one. Mine looks like this:
