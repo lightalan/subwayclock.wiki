@@ -51,7 +51,7 @@ You'll only be using this computer for the initial configuration,
 once it's setup your device will be free-standing.
 3. A Raspberry Pi compatible monitor. In my case I used a 10.1" monitor (made by SunFounder) that had a built-in mount for the Raspberry Pi on the back (see pic below). 
 It also has a port and a cable which allows the Pi to be powered from the monitor. This is pretty much an ideal setup for this project, but it's not required. If you're going to buy a monitor for this, **don't** pay the extra cost for a touch-screen, it's not necessary for this application.
-![image](SubwayClockBack.jpg)
+![image](https://user-images.githubusercontent.com/46051923/50366089-b2134380-0545-11e9-869b-0b4086011161.jpg))
 4. A HDMI cable to connect the Pi to the monitor.
 5. A class-10 micro SD card. Any that you have laying around should probably be large enough, but if you're going to buy one, you might as well get a 32GB.
 6. Either an adapter or card reader to be able to access the micro SD card from your PC.
