@@ -295,7 +295,7 @@ Then create `/home/pi/subway/startsubway.sh` which contains:
 ```
 #!/bin/bash
 #!/bin/bash
-cd /home/pi/winshare/subway
+cd /home/pi/subway
 sleep 15
 xset s 0 0
 xset s noblank
