@@ -230,7 +230,7 @@ You should see output which looks something like the following:
 
 If you get any errors, you'll need to address them.
 
-The output above is for the uptown and downtown arrival times for Q train at 
+The output above is the uptown and downtown arrival trains and times at 
 the 72nd St. and 2nd Ave station. You will need to configure and test 
 for your particular station.
 
