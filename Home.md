@@ -5,7 +5,7 @@ Most subway stations in NYC have digital train arrival clocks which display the 
 ![](https://user-images.githubusercontent.com/46051923/50366027-52b53380-0545-11e9-87f1-546a73cafe5d.jpg)
 
 
-Since I live near a subway station, I wanted one of these for my very own in my livingroom. So I made one. Mine looks like this:
+Since I live near a subway station, I wanted one of these for my very own in my living room. So I made one. Mine looks like this:
 
 ![](https://user-images.githubusercontent.com/46051923/50366056-85f7c280-0545-11e9-94c6-7a7a286da429.jpg)
 
@@ -25,7 +25,8 @@ the time of this writing.
 
 ## How Can You Make Your Own
 
-Please note that this text is a bit terse and assumes a certain familarity with the underlying technologies. 
+Please note that this text is a bit terse and assumes a certain familiarity with 
+the underlying technologies. 
 
 You might need to fill in some gaps. Google is your friend.
 
@@ -35,8 +36,8 @@ installing packages, looking up some stuff and tweaking software.
 Make sure you're up for this before you start spending money on parts.
 One thing you can do for free (not counting the value of your own time) is get 
 the software all up-and-running and configured on your own PC before you even 
-acquire any of the dedicated hardware for this projet. 
-How you specifially approach this is of course totally up to you.
+acquire any of the dedicated hardware for this project. 
+How you specifically approach this is of course totally up to you.
 
 I'm also assuming you're starting from scratch. 
 If you already have a running Raspberry Pi, you can skip many of these steps.
@@ -211,14 +212,14 @@ Copy the files `subway.py` and `mta.py` to your `/home/pi/subway`
 directory. You can use SFTP from your PC to do this either from the PC's 
 command line or using a client like Filezilla. 
 
-Make `subway.py` executable.
+Make `subway.py` and `mta.py` executable.
 
 ## Test your connection to the MTA API and configure for Your Station
 Run the following:
 
 ```
 cd /home/pi/subway
-python3 mta.py
+./mta.py
 ```
 You should see output which looks something like the following:
 
@@ -236,22 +237,30 @@ Check this list of stations
 [here](http://web.mta.info/developers/data/nyct/subway/Stations.csv) 
 and find yours.
 
+You're going to need the value of _GTFS Stop ID_ column (third column) for your
+station. For example, if your station is the one at Lexington Av and 86 St, you'll see that 
+the stop ID for this station is 626`.
+
 Note: For a given station, there are actually two IDs 
 (one for the trains running in each direction). Take the base ID 
-(e.g. "Q03" and add an "N" and an "S" to get the two actual ids to use 
-(i.e. "Q03N" and "Q03S"). 
+(e.g. "626" and add an "N" and an "S" to get the two actual ids to use 
+(i.e. "626N" and "626S"). 
 The MTA uses "N" and "S" (north and south) as directions regardless of which 
 actual compass directions the trains are traveling.
 
-Replace the references to `Q03N` and `Q03S` in the test case at the end
-of `mta.py` with your desired station IDs and re-test. 
+Now, test the API with your station by specifying the stop IDs on the command
+line to mta.py, for example:
+
+```
+./mta.py 626N 626S
+```
 
 ## Get Your Artwork
 The graphics that represent the subway lines are copyrighted and I can't 
 re-distribute them. You should be able to find versions on your own or make 
 them yourself. To get the best possible look, you should start with vector 
-images and scale them to bitmaps (using Inkscape, Cairosvg or similar 
-software) which are sized correctly for your display. For the 1280x800 
+images and scale them to bitmaps (using Inkscape, Cairosvg or similar software) 
+which are sized correctly for your display. For the 1280x800 
 monitor that I used, 300x300 PNG images worked the best. 
 The images must be square and ideally 37.5% of the vertical resolution of 
 your display. If they are not the optimal size, the software will scale them
@@ -263,7 +272,7 @@ and .png is lower-case. You will also need an image called ` unknown.png` for
 the edge case where an unknown train comes up.
 
 ## Test the Software
-From the `/home/pi/subway` directory, run `subway.py` and make sure everything is working _before_ plugging in your moinitor. 
+From the `/home/pi/subway` directory, run `subway.py` and make sure everything is working _before_ plugging in your monitor. 
 
 
 ## Connect Your Monitor
@@ -307,7 +316,7 @@ This disables the screensaver and runs the subway clock
 (and will re-start it should it ever crash).
 
 You should replace the `Q03N` and the `Q03S` with the IDs for your station 
-as well as replace the station descrptions with your own.
+as well as replace the station descriptions with your own.
 
 You'll also need to make this file executable with a
 ```
