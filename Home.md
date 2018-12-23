@@ -239,7 +239,7 @@ and find yours.
 
 You're going to need the value of _GTFS Stop ID_ column (third column) for your
 station. For example, if your station is the one at Lexington Av and 86 St, you'll see that 
-the stop ID for this station is 626`.
+the stop ID for this station is `626`.
 
 Note: For a given station, there are actually two IDs 
 (one for the trains running in each direction). Take the base ID 
