@@ -32,7 +32,8 @@ You might need to fill in some gaps. Google is your friend.
 
 This is a description of a project, not instructions for a turnkey product. 
 You're going to be messing around a little bit with hardware, flashing an OS, 
-installing packages, looking up some stuff and tweaking software.
+installing packages, looking up some stuff, creating shell scripts
+and tweaking software.
 Make sure you're up for this before you start spending money on parts.
 One thing you can do for free (not counting the value of your own time) is get 
 the software all up-and-running and configured on your own PC before you even 
