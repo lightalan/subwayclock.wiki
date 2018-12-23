@@ -225,7 +225,7 @@ cd /home/pi/subway
 You should see output which looks something like the following:
 
 ```
-('Q', [9, 18, 34, 38, 45, 53, 64, 73, 81], 'Q', [4, 14, 24])
+(['Q', 'Q', 'Q', 'Q', 'Q', 'Q', 'Q', 'Q', 'Q', 'Q', 'Q'], [2, 10, 22, 22, 32, 40, 49, 58, 66, 74, 82], ['Q', 'Q', 'Q', 'Q'], [5, 13, 21, 29])
 ```
 
 If you get any errors, you'll need to address them.
