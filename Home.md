@@ -249,7 +249,7 @@ The MTA uses "N" and "S" (north and south) as directions regardless of which
 actual compass directions the trains are traveling.
 
 Now, test the API with your station by specifying the stop IDs on the command
-line to mta.py, for example:
+line to `mta.py`, for example:
 
 ```
 ./mta.py 626N 626S
