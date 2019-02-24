@@ -180,7 +180,11 @@ Pi opens on your PC, if it doesn't either xMing is not running and/or your
 SSH client is not set for X11 forwarding.
 
 ## Changing Your Hostname
-You Pi will come with a hostname of `raspberrypi` by default. You'll likely want to change this. Do so by editing the `/etc/host` and `/etc/hosts` files.
+You Pi will come with a hostname of `raspberrypi` by default. You'll likely want to change this. Do so by running
+```
+sudo raspi-config
+```
+You will be able to change the host name under "Network Options."
 
 ## Installing the necessary Python packages
 
