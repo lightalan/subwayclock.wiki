@@ -209,7 +209,7 @@ The resulting directories should be `/home/pi/subway` and `/home/pi/subway/icons
 
 ## Get your MTA API Key
 You'll need your own MTA developer's API key in order to access realtime MTA 
-data. You can request one [here](https://datamine.mta.info/user/register). 
+data. You can request one [here](http://mtadatamine.s3-website-us-east-1.amazonaws.com/#/AccessKey). 
 Once you get your key, put it in a file called `/home/pi/subway/apikey.txt`.
 
 ## Setup your Subway Software
