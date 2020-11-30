@@ -53,7 +53,7 @@ Download Etcher from <https://www.balena.io/etcher/> which will allow you to fla
 
 Insert your SD card into your PC and run Etcher.
 
-![img](./SubwayClock_4.jpg)
+![img](https://66.media.tumblr.com/0dae9c61e7f41e70451bd134c35e0f43/tumblr_inline_pio25zSJcm1s09ygy_540.jpg)
 
 Etcher is about as simple as it could be to use. On the left, select the downloaded zip file with the OS image. In the middle, select the drive location of your SD card and then click the **flash!** button on the right. Note: Obviously everything on your SD card will be deleted by this process.
 
