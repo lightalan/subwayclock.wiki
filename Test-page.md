@@ -94,13 +94,13 @@ You're going to create two files on the root directory of this filesystem.
 1.  An empty file called `ssh` with no suffix. This will enable SSH access to your Raspberry Pi which is normally disabled by default.
 2.  A file which will setup wifi access. This file should be called `wpa_supplicant.conf` and have the following contents:
 
-    ctrl_interface=/var/run/wpa_supplicant 
-    update_config=1 
+    ctrl_interface=/var/run/wpa_supplicant
+    update_config=1
     country=US
     
-    network={ 
-      ssid="YOUR_NETWORK_NAME" 
-      psk="YOUR_WIFI_PASSWORD" 
+    network={
+      ssid="YOUR_NETWORK_NAME"
+      psk="YOUR_WIFI_PASSWORD"
       }
 
 Where `YOUR_NETWORK_NAME` is the name of your wifi network 
@@ -123,13 +123,8 @@ PC via wifi.
 
 You'll need to install two applications on your PC.
 
-1.  A SSH client such as Putty or Bitvise (Putty is simpler and good enough
-
-if you're only going to use it occasionally, Bitvise is more full-featured. 
-Both are free). In either case, 
-enable the *X11 Forwarding* option.
-
-1.  An X11 server for Windows such as Xming.
+1.  A SSH client such as Putty or Bitvise (Putty is simpler and good enough if you're only going to use it occasionally, Bitvise is more full-featured. Both are free). In either case, enable the *X11 Forwarding* option.
+2.  An X11 server for Windows such as Xming.
 
 See if you can ping your Pi from your PC using the hostname `raspberrypi` which 
 will be your Pi's default hostname. If that doesn't work, log into your 
