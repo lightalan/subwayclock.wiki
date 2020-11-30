@@ -2,7 +2,7 @@
 
 Most subway stations in NYC have digital train arrival clocks which display the times of the next train arrivals and look like this:
 
-![img](https://user-images.githubusercontent.com/46051923/50366089-b2134380-0545-11e9-869b-0b4086011161.jpg)
+![img](https://user-images.githubusercontent.com/46051923/50366027-52b53380-0545-11e9-87f1-546a73cafe5d.jpg)
 
 Since I live near a subway station, I wanted one of these for my very own in my living room. So I made one. Mine looks like this:
 
@@ -40,7 +40,7 @@ I'm also assuming you're starting from scratch. If you already have a running Ra
 7.  I recommend that you get a case for the Raspberry Pi, even if your final state consists of mounting your Pi to your monitor like I did. You'll want a case for the Pi while you're messing around with it and getting it to work. Get a cheap one.
 8.  A power supply for your Raspberry Pi
 
-![img](https://66.media.tumblr.com/0dae9c61e7f41e70451bd134c35e0f43/tumblr_inline_pio25zSJcm1s09ygy_540.jpg)
+![img](https://user-images.githubusercontent.com/46051923/50366089-b2134380-0545-11e9-869b-0b4086011161.jpg)
 
 
 # Preparing your Raspberry Pi and allowing headless operation
